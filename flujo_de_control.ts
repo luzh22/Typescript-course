@@ -242,14 +242,77 @@
 //})
 
  // ==========================================
-//Declaración break
+//Declaración break 
+//para que el bucle se detenga cuando el usuario ingrese 0
+// ==========================================
+        
+  //while (true){
+   // let usuario: string | null =prompt("ingrese el numero");
+    //let numero: number = Number(usuario)
+    //if (numero == 0){
+      //break;
+    //}
+    //console.log(numero);
+  //}
+
+   // ==========================================
+//Declaración break con for
+//se utiliza bucle for para inprimir los numeros del 1 al 7 
+// ==========================================
+      
+  //for ( let i : number  = 1; i <= 7; i++){
+    //if (i == 9){
+      //break;
+    //}
+    //console.log(i);
+  //}
+    // ==========================================
+//Declaración break con bucle whilw
+//Si el valor de entrada es negativo, numInput < 0se convierte en true, y la breakinstrucción finaliza el bucle.
+//De lo contrario, el valor de entrada se agrega alsumavariable.
 // ==========================================
 
-  while (true){
-    let usuario: string | null =prompt("ingrese el numero");
-    let numero: number = Number(usuario)
-    if (numero == 0){
-      break;
+//7let suma  : number = 0;
+//while (true) {
+  //let ingresa : string | null = prompt("ingrese el numero ");
+  //let  num1 : number = Number (ingresa);
+
+  //if (num1 < 0 ) {
+    //break;
+  //}
+  //else{
+    // suma += num1;
+   //}
+//}
+//console.log(`la suma de los numeros es: ${suma}`);
+
+   // ==========================================
+//break instrucción dentro de una instrucción switch para terminar un caso.
+// ==========================================
+
+//let fruit: string = "apple";
+
+//switch (fruit) {
+    //case "Banana":
+       // console.log("Banana is good!");
+        //break;
+   // case "Apple":
+       // console.log("Apple is tasty!");
+       // break;
+   // default:
+        //console.log("Unknown fruit!");
+//}
+
+ // ==========================================
+//Usando break con etiquetas
+//
+// ==========================================
+
+bucleexterior: for (let o : number = 1; 2 <=3;  o ++){
+  bucleinterior : for (let a : number = 1; a <= 3; a++ ){
+    if (a ===3){
+      break bucleexterior;
     }
-    console.log(numero);
-  }
+    console.log(`o = ${o}, a = ${a} `);
+  } 
+}
